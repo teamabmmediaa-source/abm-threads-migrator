@@ -5,6 +5,10 @@
  },
  "alerts": [
   {
+   "at": "2026-11-30T04:32:26+00:00",
+   "message": "Could not refresh the threads token: HTTP 400: API access blocked. (code 200, subcode 5258005)"
+  },
+  {
    "at": "2026-11-29T22:25:09+00:00",
    "message": "Run stopped by an API error, will try again next run: HTTP 400: API access blocked. (code 200, subcode 5258005)"
   },
@@ -78,10 +82,6 @@
   },
   {
    "at": "2026-11-28T14:50:54+00:00",
-   "message": "Run stopped by an API error, will try again next run: HTTP 400: API access blocked. (code 200, subcode 5258005)"
-  },
-  {
-   "at": "2026-11-28T14:02:21+00:00",
    "message": "Run stopped by an API error, will try again next run: HTTP 400: API access blocked. (code 200, subcode 5258005)"
   }
  ],
@@ -1578,7 +1578,9 @@
    "   codec_name=h264\n   profile=Main\n   codec_type=video\n   width=200\n   height=360\n   pix_fmt=yuv420p\n   r_frame_rate=30/1\n   bit_rate=231261\n   codec_name=aac\n   profile=HE-AAC\n   codec_type=audio\n   sample_rate=48000\n   channels=2\n   r_frame_rate=0/0\n   bit_rate=72572\n   format_name=mov,mp4,m4a,3gp,3g2,mj2\n   duration=47.038708\n   size=1822218\n   bit_rate=309909\n   "
   ]
  },
- "tokens": {},
+ "tokens": {
+  "instagram_expires_at": "never (system-user token)"
+ },
  "used_slots": [
   "2026-11-24T15:30+00:00"
  ],
