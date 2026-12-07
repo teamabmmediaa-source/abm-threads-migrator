@@ -5,6 +5,10 @@
  },
  "alerts": [
   {
+   "at": "2026-12-07T04:30:57+00:00",
+   "message": "Could not refresh the threads token: HTTP 400: API access blocked. (code 200, subcode 5258005)"
+  },
+  {
    "at": "2026-12-07T01:07:00+00:00",
    "message": "Run stopped by an API error, will try again next run: HTTP 400: API access blocked. (code 200, subcode 5258005)"
   },
@@ -78,10 +82,6 @@
   },
   {
    "at": "2026-12-01T22:44:05+00:00",
-   "message": "Run stopped by an API error, will try again next run: HTTP 400: API access blocked. (code 200, subcode 5258005)"
-  },
-  {
-   "at": "2026-12-01T21:03:13+00:00",
    "message": "Run stopped by an API error, will try again next run: HTTP 400: API access blocked. (code 200, subcode 5258005)"
   }
  ],
