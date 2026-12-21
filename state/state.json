@@ -5,6 +5,10 @@
  },
  "alerts": [
   {
+   "at": "2026-12-21T10:36:45+00:00",
+   "message": "Tokens were refreshed but GH_PAT is not set, so the new values could not be saved. Old tokens still work until their expiry date; add GH_PAT (SETUP.md step 5)."
+  },
+  {
    "at": "2026-12-14T19:18:28+00:00",
    "message": "Tokens were refreshed but GH_PAT is not set, so the new values could not be saved. Old tokens still work until their expiry date; add GH_PAT (SETUP.md step 5)."
   },
@@ -78,10 +82,6 @@
   },
   {
    "at": "2026-12-03T16:11:21+00:00",
-   "message": "Run stopped by an API error, will try again next run: HTTP 400: API access blocked. (code 200, subcode 5258005)"
-  },
-  {
-   "at": "2026-12-03T13:38:29+00:00",
    "message": "Run stopped by an API error, will try again next run: HTTP 400: API access blocked. (code 200, subcode 5258005)"
   }
  ],
@@ -1580,7 +1580,7 @@
  },
  "tokens": {
   "instagram_expires_at": "never (system-user token)",
-  "threads_expires_at": "2027-02-12T19:18:28+00:00"
+  "threads_expires_at": "2027-02-19T10:36:45+00:00"
  },
  "used_slots": [
   "2026-11-24T15:30+00:00"
